@@ -16,7 +16,7 @@
 **[HowTo]** Importing a .zip Library https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries#importing-a-zip-library
 4. Install the required libraries (https://github.com/e2002/yoradio#libraries), depending on your hardware usage using the Library Manager \
 **[HowTo]** Installing Libraries Using the Library Manager https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries#using-the-library-manager
-5. Download the latest version of ёРадио https://github.com/e2002/yoradio and unpack it \
+5. Download the latest version of [ёРадио](https://github.com/e2002/yoradio) and unpack it \
 **[HowTo]** Downloading from GitHub https://sites.northwestern.edu/researchcomputing/resources/downloading-from-github/
 ## Build & Flash
 0. Copy _yoradio/exsamples/myoptions.h_ in to project root directory _yoradio/yoRadio/_
