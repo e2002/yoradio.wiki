@@ -2,3 +2,4 @@
 * [How to flash](How-to-flash)
 * [Frequently asked questions](FAQ)
 * [About plugins](Plugins)
+* [Web-radio links](Web-radio-links)
