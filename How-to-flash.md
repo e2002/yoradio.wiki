@@ -12,7 +12,7 @@
 2. Install the **ESP32 Filesystem Uploader** in Arduino IDE \
 **[HowTo]** Installing ESP32 Filesystem Uploader in Arduino IDE https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/
 3. Install the latest versions of required Libraries ([ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer), [AsyncTCP](https://github.com/me-no-dev/AsyncTCP)) from Github \
-**[HowTo]** Downloading from GitHub https://sites.northwestern.edu/researchcomputing/resources/downloading-from-github/
+**[HowTo]** Downloading from GitHub https://sites.northwestern.edu/researchcomputing/resources/downloading-from-github/ \
 **[HowTo]** Importing a .zip Library https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries#importing-a-zip-library
 4. Install the required libraries (https://github.com/e2002/yoradio#libraries), depending on your hardware usage using the Library Manager \
 **[HowTo]** Installing Libraries Using the Library Manager https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries#using-the-library-manager
