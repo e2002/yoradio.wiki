@@ -77,13 +77,13 @@ sleep x     : sleep for x minutes right now
 sys.tzo
 tzo         : current timezone value
 -------------
-sys.tzo("ч:м")
-tzo(ч:м)
-tzo ч:м     : set timezone value
+sys.tzo("h:m")
+tzo(h:m)
+tzo h:m     : set timezone value
 -------------
-sys.tzo("ч")
-tzo(ч)
-tzo ч       : set timezone value (hours only)
+sys.tzo("h")
+tzo(h)
+tzo h       : set timezone value (hours only)
 -------------
 sys.date
 date
