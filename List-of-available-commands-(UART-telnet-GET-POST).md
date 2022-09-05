@@ -1,4 +1,4 @@
-### Telnet/Serial
+### UART/Telnet
 ---
 #### CLI (each command has multiple ways of writing)
 ```
