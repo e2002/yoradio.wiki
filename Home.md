@@ -3,4 +3,4 @@
 * [Frequently asked questions](FAQ)
 * [About plugins](Plugins)
 * [Web-radio links](Web-radio-links)
-* [List-of-available-commands](List-of-available-commands)
+* [List-of-available-commands](List-of-available-commands-(UART-telnet-GET-POST))
