@@ -126,7 +126,10 @@ wifi.discon
 disconnect
 discon      : reconnect to wifi
 ```
-### POST/GET ( http://<yoradioip>/?command )
+### POST/GET 
+```
+http://<yoradioip>/?command
+```
 ---
 ```
 start           : start
