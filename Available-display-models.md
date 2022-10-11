@@ -1,0 +1,35 @@
+| Model  | Description | Link   |
+| ------ | ------      | ------ |
+| **DSP_DUMMY**        | without display (by default) | -                                                 |
+| **DSP_ST7735** *      | see note *                   | https://aliexpress.com/item/1005002822797745.html |
+| **DSP_SSD1306**      | 128x64 0.96'                 | https://aliexpress.com/item/1005001621806398.html |
+| **DSP_NOKIA5110**    | 84x48 1.6'                   | https://aliexpress.com/item/1005001621837569.html |
+| **DSP_ST7789**       | 320x240  2.4'                | https://aliexpress.com/item/32960241206.html      |
+| **DSP_SH1106**       | 128x64   1.3'                | https://aliexpress.com/item/32683094040.html      |
+| **DSP_1602I2C**      | 16x2                         | https://aliexpress.com/item/32305776560.html      |
+| **DSP_SSD1306x32**   | 128x32   0.91'               | https://aliexpress.com/item/32798439084.html      |
+| **DSP_SSD1327**      | 128x128  1.5'                | https://aliexpress.com/item/1005001414175498.html |
+| **DSP_ILI9341**      | 320x240  3.2'                | https://aliexpress.com/item/33048191074.html      |
+| **DSP_SSD1305**      | 128x64   2.4' SSD1305 and SSD1309 SPI | https://aliexpress.com/item/32950307344.html |
+| **DSP_SH1107**       | 128x64   1.3'                | https://aliexpress.com/item/4000551696674.html    |
+| **DSP_1602**         | 16x2                         | https://aliexpress.com/item/32685016568.html      |
+| **DSP_GC9106**       | 160x80 0.96' (looks like ST7735S, but it's not him) | https://aliexpress.com/item/32947890530.html |
+| **DSP_2004I2C**      | 20x4                         | https://aliexpress.com/item/32783128355.html      |
+| **DSP_2004**         | 20x4                         | https://aliexpress.com/item/32783128355.html      |
+| **DSP_SSD1305I2C**   | 128x64 2.4' SSD1305 and SSD1309 I2C  | https://aliexpress.com/item/32950307344.html |
+| **DSP_ILI9225**      | 1220x176  2.0'               | https://aliexpress.com/item/32952021835.html      |
+| **DSP_ST7789_240**   | 240x240  1.3' see note **    | https://aliexpress.com/item/32996979276.html      |
+                    
+---
+                  
+\* **DSP_ST7735** display model is used with an additional **DTYPE** parameter. <br /> exsample: `#define DTYPE INITR_BLACKTAB`
+| DTYPE  | Description | Link   |
+| ------ | ------      | ------ |
+| **INITR_BLACKTAB**    | 160x128  1.8' (by default) | https://aliexpress.ru/item/1005002822797745.html | 
+| **INITR_144GREENTAB** | 1.44' 128x128              | https://aliexpress.ru/item/1005002822797745.html |
+| **INITR_MINI160x80**  | 0.96' 160x80 ST7735S       | -                                                |
+| **INITR_GREENTAB**    | -                          | -                                                |
+| **INITR_REDTAB**      | -                          | -                                                |
+---
+\** **DSP_ST7789_240** requires further development when used in conjunction with the VS1053 module <br />
+See the link https://www.instructables.com/Adding-CS-Pin-to-13-LCD/
