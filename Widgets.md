@@ -65,3 +65,53 @@ struct MoveConfig {
   int16_t width;
 };
 ```
+### Widgets description
+---
+```cpp
+/* SROLLS  */
+const ScrollConfig metaConf       // Station name
+const ScrollConfig title1Conf     // Artist
+const ScrollConfig title2Conf     // Song Title
+const ScrollConfig playlistConf   // Current station in the playlist
+const ScrollConfig apTitleConf    // Acces point mode title
+const ScrollConfig apSettConf     // Acces point mode settings string
+const ScrollConfig weatherConf    // Weather
+
+/* BACKGROUNDS  */
+const FillConfig   metaBGConf     // Station name bg
+const FillConfig   volbarConf     // Volume bar
+const FillConfig  playlBGConf     // Background of the current station in the playlist
+const FillConfig  heapbarConf     // Heap bar
+
+/* WIDGETS  */
+const WidgetConfig bootstrConf    // Boot string (Trying to APName)
+const WidgetConfig bitrateConf    // Bitrate widget
+const WidgetConfig voltxtConf     // Value of the volume
+const WidgetConfig  iptxtConf     // Current IP address
+const WidgetConfig   rssiConf     // RSSI
+const WidgetConfig numConf        // Number of station / Value of the volume in adjustment mode
+const WidgetConfig apNameConf     // Acces point title
+const WidgetConfig apName2Conf    // Acces point value
+const WidgetConfig apPassConf     // Password title
+const WidgetConfig apPass2Conf    // Password value
+const WidgetConfig  clockConf     // Clock widget position
+const WidgetConfig vuConf         // VU widget position
+
+const WidgetConfig bootWdtConf    // Boot widget
+const ProgressConfig bootPrgConf  // Boot progress
+
+/* BANDS  */
+const VUBandsConfig bandsConf     // VU bands config
+
+/* STRINGS  */
+const char         numtxtFmt[]    // Number of station / Value of the volume in adjustment mode format
+const char           rssiFmt[]    // RSSI format
+const char          iptxtFmt[]    // IP format
+const char         voltxtFmt[]    // Volume format
+const char        bitrateFmt[]    // Bitrate format
+
+/* MOVES  (Move some widgets in PLAY mode)*/
+const MoveConfig    clockMove     // Clock widget
+const MoveConfig   weatherMove    // Weather widget
+const MoveConfig   weatherMoveVU  // Weather widget if VU enabled
+```
