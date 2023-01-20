@@ -20,7 +20,9 @@
 | **DSP_ILI9225**      | 1220x176  2.0'               | https://aliexpress.com/item/32952021835.html      |
 | **DSP_ST7789_240**   | 240x240  1.3' see note **    | https://aliexpress.com/item/32996979276.html      |
 | **DSP_ST7796**       | 480x320  3.5'                | https://aliexpress.com/item/1005004632953455.html?sku_id=12000029911293172      |
-| **DSP_GC9A01A**      | 240x240  1.28'               | https://aliexpress.com/item/1005004069703494.html?sku_id=12000029869654615      |                    
+| **DSP_GC9A01A**      | 240x240  1.28'               | https://aliexpress.com/item/1005004069703494.html?sku_id=12000029869654615      |
+| **DSP_ILI9488**      | 480x320  3.5'                | https://aliexpress.com/item/1005001999296476.html?sku_id=12000018365356570      |
+| **DSP_ILI9486**      | 480x320  3.5'                | https://aliexpress.com/item/1005001999296476.html?sku_id=12000018365356568      |                    
 ---
                   
 \* **DSP_ST7735** display model is used with an additional **DTYPE** parameter. <br /> exsample: `#define DTYPE INITR_BLACKTAB`
