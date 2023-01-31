@@ -20,8 +20,9 @@
 5. Download the latest version of [ёРадио](https://github.com/e2002/yoradio) and unpack it \
 **[HowTo]** Downloading from GitHub https://sites.northwestern.edu/researchcomputing/resources/downloading-from-github/
 ## Build & Flash
-0. Copy _yoradio/exsamples/myoptions.h_ in to project root directory _yoradio/yoRadio/_
-
+0-a. Copy _yoradio/exsamples/myoptions.h_ in to project root directory _yoradio/yoRadio/_ \
+or \
+0-b. Generate your own myoptions.h file using the online tool [simple myoptions.h generator](https://e2002.github.io/docs/myoptions-generator.html)
 1. Open _yoradio/yoRadio/yoRadio.ino_ in Arduino IDE
 2. Uncomment the necessary settings in the _myoptions.h_ file and change them according to the connected modules (display, DAC, encoder, etc.). 
 3. Set up the ESP32 board according to [the picture](https://github.com/e2002/yoradio/blob/main/images/board3.jpg)
