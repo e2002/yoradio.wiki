@@ -25,10 +25,11 @@ or \
 0-b. Generate your own myoptions.h file using the online tool [simple myoptions.h generator](https://e2002.github.io/docs/myoptions-generator.html)
 1. Open _yoradio/yoRadio/yoRadio.ino_ in Arduino IDE
 2. Uncomment the necessary settings in the _myoptions.h_ file and change them according to the connected modules (display, DAC, encoder, etc.). 
-3. Set up the ESP32 board according to [the picture](https://github.com/e2002/yoradio/blob/main/images/board3.jpg)
-4. Upload Data to ESP32 via Tools > [ESP32 Sketch Data Upload](https://github.com/e2002/yoradio/blob/main/images/board2.jpg)
-5. Upload Sketch to ESP32 via **Sketch > Upload**
-6. Reboot ESP32
+3. Replace file **Arduino/libraries/Adafruit_GFX_Library/glcdfont.c** with file **yoRadio/fonts/glcdfont.c** and restart Arduino IDE.
+4. Set up the ESP32 board according to [the picture](https://github.com/e2002/yoradio/blob/main/images/board3.jpg)
+5. Upload Data to ESP32 via Tools > [ESP32 Sketch Data Upload](https://github.com/e2002/yoradio/blob/main/images/board2.jpg)
+6. Upload Sketch to ESP32 via **Sketch > Upload**
+7. Reboot ESP32
 ## Adjustment
 0. Connect to yoRadioAP acces point with password 12345987, go to http://192.168.4.1/ and configure wifi connections.
 
