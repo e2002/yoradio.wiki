@@ -1,6 +1,6 @@
 ## Table of contents
 * [How to flash](How-to-flash)
-* [Initial setting](Initial-setting)
+* [WEB-Board Uploader](WEB-Board-Uploader)
 * [Frequently asked questions](FAQ)
 * [About plugins](Plugins)
 * [Web-radio links](Web-radio-links)
