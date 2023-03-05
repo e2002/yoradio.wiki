@@ -27,5 +27,5 @@
 ---
 ## How to open WEB Board Uploader?
 - Firmware is fresh - Uploader will open automatically
-- Your firmware is newer than 0.9.000 - go to Settings >> System >> Update >> Board
-- Your firmware is older than 0.9.000 - go to http://\<yoradioipaddress\>/webboard
+- Your firmware is newer than v0.9.000 - go to Settings >> System >> Update >> Board
+- You have updated the firmware on the v0.9.000 from an older one - go to http://\<yoradioipaddress\>/webboard
