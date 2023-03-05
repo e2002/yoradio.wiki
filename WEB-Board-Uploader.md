@@ -25,7 +25,7 @@
 - click the "Upload Files" button
 - press Ctrl-F5 in Browser
 ---
-## How to get into the Uploader?
+## How to open WEB Board Uploader?
 - Firmware is fresh - Uploader will open automatically
 - Your firmware is newer than 0.9.000 - go to Settings >> System >> Update >> Board
 - Your firmware is older than 0.9.000 - go to http://\<yoradioipaddress\>/webboard
