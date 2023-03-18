@@ -1,7 +1,7 @@
 | Model  | Description | Link   |
 | ------ | ------      | ------ |
 | **DSP_DUMMY**        | without display (by default) | -                                                 |
-| **DSP_ST7735** *      | see note [[1]](#note1)                   | https://aliexpress.com/item/1005002822797745.html |
+| **DSP_ST7735** *      | see note [[1]](#1-dsp_st7735)                   | https://aliexpress.com/item/1005002822797745.html |
 | **DSP_SSD1306**      | 128x64 0.96'                 | https://aliexpress.com/item/1005001621806398.html |
 | **DSP_NOKIA5110**    | 84x48 1.6'                   | https://aliexpress.com/item/1005001621837569.html |
 | **DSP_ST7789**       | 320x240  2.4'                | https://aliexpress.com/item/32960241206.html      |
@@ -18,7 +18,7 @@
 | **DSP_2004**         | 20x4                         | https://aliexpress.com/item/32783128355.html      |
 | **DSP_SSD1305I2C**   | 128x64 2.4' SSD1305 and SSD1309 I2C  | https://aliexpress.com/item/32950307344.html |
 | **DSP_ILI9225**      | 1220x176  2.0'               | https://aliexpress.com/item/32952021835.html      |
-| **DSP_ST7789_240**   | 240x240  1.3' see note [[2]](#note2)    | https://aliexpress.com/item/32996979276.html      |
+| **DSP_ST7789_240**   | 240x240  1.3' see note [[2]](#2-dsp_st7789_240)    | https://aliexpress.com/item/32996979276.html      |
 | **DSP_ST7796**       | 480x320  3.5'                | https://aliexpress.com/item/1005004632953455.html?sku_id=12000029911293172      |
 | **DSP_GC9A01A**      | 240x240  1.28'               | https://aliexpress.com/item/1005004069703494.html?sku_id=12000029869654615      |
 | **DSP_ILI9488**      | 480x320  3.5'                | https://aliexpress.com/item/1005001999296476.html?sku_id=12000018365356570      |
@@ -27,7 +27,8 @@
 | **DSP_ST7920**       | 128x64  2.6' see note [4]   | https://aliexpress.com/item/32699482638.html      |
 ---
                   
-<a name="note1"></a>[1] **DSP_ST7735** display model is used with an additional **DTYPE** parameter. <br /> exsample: `#define DTYPE INITR_BLACKTAB`
+#### [1] DSP_ST7735 
+This display model is used with an additional **DTYPE** parameter. <br /> exsample: `#define DTYPE INITR_BLACKTAB`
 | DTYPE  | Description | Link   |
 | ------ | ------      | ------ |
 | **INITR_BLACKTAB**    | 160x128  1.8' (by default) | https://aliexpress.ru/item/1005002822797745.html | 
@@ -36,5 +37,6 @@
 | **INITR_GREENTAB**    | -                          | -                                                |
 | **INITR_REDTAB**      | -                          | -                                                |
 ---
-<a name="note2"></a>[2] **DSP_ST7789_240** requires further development when used in conjunction with the VS1053 module <br />
+#### [2] DSP_ST7789_240 
+ST7789 requires further development when used in conjunction with the VS1053 module <br />
 See the link https://www.instructables.com/Adding-CS-Pin-to-13-LCD/
