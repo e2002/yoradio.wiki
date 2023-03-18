@@ -46,6 +46,7 @@ See the link https://www.instructables.com/Adding-CS-Pin-to-13-LCD/
 #### [3] DSP_SSD1322
 The display is connected in 4SPI mode. To activate this mode, you need to set the jumpers in a certain way 
 ![SSD1322](https://user-images.githubusercontent.com/4333855/226093622-ad787def-c936-4e90-b990-3adc2f2d359d.jpg)
+
 Connection:
 |DSP |     |    ESP|
 | ------ | ------      | ------ |
@@ -59,3 +60,17 @@ Connection:
 
 ---
 #### [4] DSP_ST7920
+![ST7920](https://user-images.githubusercontent.com/4333855/226093894-dc0181be-7510-4c4a-88d1-15e74fa08a86.jpg)
+
+Connection:
+|DSP     |     |ESP|
+| ------ | ------      | ------ |
+|1       |»    |GND|
+|2       |»    |5V|
+|4       |»    |TFT_CS|
+|5       |»    |23 (MOSI)|
+|6       |»    |18 (SCK)|
+|15      |»    |GND|
+|17      |»    |EN|
+|19      |»    |BRIGHTNESS_PIN|
+|20      |»    |GND|
