@@ -23,8 +23,8 @@
 | **DSP_GC9A01A**      | 240x240  1.28'               | https://aliexpress.com/item/1005004069703494.html?sku_id=12000029869654615      |
 | **DSP_ILI9488**      | 480x320  3.5'                | https://aliexpress.com/item/1005001999296476.html?sku_id=12000018365356570      |
 | **DSP_ILI9486**      | 480x320  3.5'                | https://aliexpress.com/item/1005001999296476.html?sku_id=12000018365356568      |                    
-| **DSP_SSD1322**      | 256x64  2.8' see note [3]    | https://aliexpress.com/item/1005003480981568.html      |
-| **DSP_ST7920**       | 128x64  2.6' see note [4]   | https://aliexpress.com/item/32699482638.html      |
+| **DSP_SSD1322**      | 256x64  2.8' see note [[3]](#3-dsp_ssd1322)    | https://aliexpress.com/item/1005003480981568.html      |
+| **DSP_ST7920**       | 128x64  2.6' see note [[4]](#4-dsp_st7920)   | https://aliexpress.com/item/32699482638.html      |
 ---
                   
 #### [1] DSP_ST7735 
@@ -37,6 +37,25 @@ This display model is used with an additional **DTYPE** parameter. <br /> exsamp
 | **INITR_GREENTAB**    | -                          | -                                                |
 | **INITR_REDTAB**      | -                          | -                                                |
 ---
+
 #### [2] DSP_ST7789_240 
 ST7789 requires further development when used in conjunction with the VS1053 module <br />
 See the link https://www.instructables.com/Adding-CS-Pin-to-13-LCD/
+
+---
+#### [3] DSP_SSD1322
+The display is connected in 4SPI mode. To activate this mode, you need to set the jumpers in a certain way 
+![SSD1322](https://user-images.githubusercontent.com/4333855/226093622-ad787def-c936-4e90-b990-3adc2f2d359d.jpg)
+Connection:
+|DSP |     |    ESP|
+| ------ | ------      | ------ |
+|1       |»    |GND|
+|2       |»    |5V|
+|4       |»    |18 (SCK)|
+|5       |»    |23 (MOSI)|
+|14      |»    |TFT_DC|
+|15      |»    |TFT_RST|
+|16      |»    |TFT_CS|
+
+---
+#### [4] DSP_ST7920
