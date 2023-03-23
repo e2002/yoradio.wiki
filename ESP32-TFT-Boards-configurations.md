@@ -14,7 +14,7 @@ https://aliexpress.com/item/1005004502250619.html
 #define TFT_RST             -1
 #define LED_BUILTIN         17
 #define BRIGHTNESS_PIN      21
-#define I2S_DOUT            12
+#define I2S_DOUT            22
 #define I2S_BCLK            16
 #define I2S_LRC             4
 #define TS_MODEL            TS_MODEL_XPT2046
