@@ -39,7 +39,8 @@ https://aliexpress.com/item/1005004632953455.html?sku_id=12000029911293172
 #define TFT_RST             -1
 #define LED_BUILTIN         17
 #define BRIGHTNESS_PIN      27
-#define I2S_DOUT            12
+#define SDC_CS              5
+#define I2S_DOUT            22
 #define I2S_BCLK            16
 #define I2S_LRC             4
 #define TS_MODEL            TS_MODEL_GT911
