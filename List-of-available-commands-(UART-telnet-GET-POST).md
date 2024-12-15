@@ -98,6 +98,9 @@ heap        : free heap space
 sys.boot
 boot
 reboot      : reboot
+-------------
+sys.reset
+reset       : reset settings to default
 ```
 #### WIFI (each command has multiple ways of writing)
 ```
@@ -148,4 +151,5 @@ dspon=x         : display on/off, x=0 - off, x=1 - on
 dim=x           : display brightness x=(0-100) (if supported)
 sleep=x&after=y : sleep for x minutes after y minutes
 sleep=x         : sleep for x minutes right now
+reset           : reset settings to default
 ```
