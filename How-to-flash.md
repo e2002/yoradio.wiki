@@ -26,7 +26,7 @@ or \
 1. Open _yoradio/yoRadio/yoRadio.ino_ in Arduino IDE
 2. Uncomment the necessary settings in the _myoptions.h_ file and change them according to the connected modules (display, DAC, encoder, etc.). 
 3. Replace file **Arduino/libraries/Adafruit_GFX_Library/glcdfont.c** with file **yoRadio/fonts/glcdfont.c** and restart Arduino IDE.
-4. Set up the ESP32 board according to [the picture](https://github.com/e2002/yoradio/blob/main/images/board3.jpg)
+4. Set up the ESP32 board according to [the picture](https://github.com/e2002/yoradio/blob/main/images/board4.jpg)
 5. Upload Data to ESP32 via Tools > [ESP32 Sketch Data Upload](https://github.com/e2002/yoradio/blob/main/images/board2.jpg)
 6. Upload Sketch to ESP32 via **Sketch > Upload**
 7. Reboot ESP32
