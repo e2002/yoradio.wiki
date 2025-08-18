@@ -17,7 +17,7 @@
 | **DSP_2004I2C**      | 20x4                         | https://aliexpress.com/item/32783128355.html      |
 | **DSP_2004**         | 20x4                         | https://aliexpress.com/item/32783128355.html      |
 | **DSP_SSD1305I2C**   | 128x64 2.4' SSD1305 and SSD1309 I2C  | https://aliexpress.com/item/32950307344.html |
-| **DSP_ILI9225**      | 1220x176  2.0'               | https://aliexpress.com/item/32952021835.html      |
+| **DSP_ILI9225**      | 220x176  2.0'               | https://aliexpress.com/item/32952021835.html      |
 | **DSP_ST7789_240**   | 240x240  1.3' see note [[2]](#2-dsp_st7789_240)    | https://aliexpress.com/item/32996979276.html      |
 | **DSP_ST7796**       | 480x320  3.5'                | https://aliexpress.com/item/1005004632953455.html?sku_id=12000029911293172      |
 | **DSP_GC9A01A**      | 240x240  1.28'               | https://aliexpress.com/item/1005004069703494.html?sku_id=12000029869654615      |
