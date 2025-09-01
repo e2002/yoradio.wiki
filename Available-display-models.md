@@ -26,6 +26,9 @@
 | **DSP_SSD1322**      | 256x64  2.8' see note [[3]](#3-dsp_ssd1322)    | https://aliexpress.com/item/1005003480981568.html      |
 | **DSP_ST7920**       | 128x64  2.6' see note [[4]](#4-dsp_st7920)   | https://aliexpress.com/item/32699482638.html      |
 | **DSP_ST7789_76**    | 284x76  2.25' see note [[5]](#5-dsp_st7789_76)                | https://aliexpress.ru/item/1005009016973081.html      |
+| **DSP_2002I2C**      | 20x2                         | https://aliexpress.com/item/32812259852.html      |
+| **DSP_2002**         | 20x2                         | https://aliexpress.com/item/32812259852.html      |
+| **DSP_ST7789_170**   | 320x1706  1.9'               | https://aliexpress.com/item/1005008723378017.html |
 ---
                   
 #### [1] DSP_ST7735 
